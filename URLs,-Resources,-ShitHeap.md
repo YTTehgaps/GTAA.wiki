@@ -1,7 +1,9 @@
-## RESEARCH LINKS, URLS, RESOURCES
+---
+---
 
-### https://www.one-tab.com/page/vJuV2PKJSp6qZo-MaTh9bg
+**RESEARCH: LINKS, URLS, RESOURCES**
 
+* https://www.one-tab.com/page/vJuV2PKJSp6qZo-MaTh9bg
 * https://gpuopen.com/ | GPUOpen - GPUOpen
 * https://developer.amd.com/tools-and-sdks/ | Tools & SDKs - AMD
 * https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_API_Reference.pdf | AMF/AMF_API_Reference.pdf at master · GPUOpen-LibrariesAndSDKs/AMF
