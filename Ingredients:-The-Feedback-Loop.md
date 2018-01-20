@@ -1,4 +1,4 @@
-### Application Stack Index
+### Rough Index of Applications Stack
 1. GTAV
 1. Image Capture
 1. Image Processing
@@ -19,6 +19,5 @@ GRAPHICS SETTINGS:
 MODS
 Modmenu disable overlays, UI etc for clean framegrab
   in future render minimap outside of game-frame output for navigation?
-
-
 Image Capture
+NvIFR SDK - nvidia proprietary SDK for D3D11 capture of applications and 
