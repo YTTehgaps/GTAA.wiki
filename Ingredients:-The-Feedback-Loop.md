@@ -7,8 +7,11 @@
 GTAV
 GRAPHICS SETTINGS:
 ![graphical-settings-01](https://i.imgur.com/myoGJ4n.jpg)
+
 ![graphical-settings-02](https://imgur.com/tu3mu5f)
+
 ![graphical-settings-03](https://imgur.com/ToSnaPO)
+
 ![graphical-settings-03](https://imgur.com/bvVbZLM)
 
 
