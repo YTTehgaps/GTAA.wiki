@@ -21,27 +21,3 @@ https://www.nvidia.com/en-us/titan/titan-v/ | The World’s Most Powerful PC GPU
 https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units#Workstation_GPUs | Wiki Nv GPUs
 https://en.wikipedia.org/wiki/Nvidia_Quadro | Nvidia Quadro - Wikipedia (Wiki Nv GPUs)
 https://www.computerworld.com/article/2491687/virtualization/amd-speeds-up-virtual-desktop-delivery-with-new-graphics-cards.html | AMD speeds up virtual desktop delivery with new graphics cards | Computerworld
-
-CURRENT ISSUES:
-Image Capture:
-  AMD w.i.p
-  (Nvidia to use NvIFR (windowed), NvFBC (fullscreen))
-
-UI Overlay needs to be disabled
-  use gta modmenu, disable ui etc.
-  
-Further FPS improvement
-  mod: disable pedestrians & foliage. lower population randomness
-  template for graphical settings
-
-
-_UPCOMING ISSUES:
-a language to start AI
-an AI
-a better AI
-the AI is shit
-There is no water
-They figured this out in 1985...
-
----
-
