@@ -1,4 +1,4 @@
-### Feedback Loop Index (Entire System)
+# Index (Entire Loop)
 1. GTAV
 1. Image Capture
 1. Image Processing
@@ -6,7 +6,8 @@
 
 ---
 ---
-### Graphical Settings 
+# GTAV
+#### Graphical Settings  
 
 Setting | Option
 ------------ | -------------
