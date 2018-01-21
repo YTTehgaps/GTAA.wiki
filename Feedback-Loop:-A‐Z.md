@@ -1,11 +1,14 @@
-# Index (Entire Loop)
-1. [GTAV](https://github.com/YTTehgaps/GTAA/wiki/Feedback-Loop:-A%E2%80%90Z#gtav)
-1. Image Capture
-1. Image Processing
-1. Key Output/Vehicle Controls
+<a name="^"></a>
+# **Index (Entire Feedback Loop A-Z)**  
 
----
----
+1. [GTAV](#gtav)
+1. [Image Capture](#image-capture)
+1. [Image Processing](#image-processing)
+1. [Key Output/Vehicle Controls](#program-output)
+
+---  
+
+
 # GTAV
 #### Graphical Settings  
 
@@ -23,7 +26,8 @@ Soft Shadows| Hardware Optimised
 Anisotropic Filtering| ≥ 16
 Tesselation| Hardware Optimised, Low or Better
 Advanced Settings: Extended Distance Scaling| 100%
-**Other Settings**| **Irrelevant/Lower to increase performance**
+**Other Settings**| **Irrelevant/Lower to increase performance**  
+
 
 ![graphical-settings-01](https://i.imgur.com/myoGJ4n.jpg)
 
@@ -34,8 +38,40 @@ Advanced Settings: Extended Distance Scaling| 100%
 ![graphical-settings-04](https://imgur.com/bvVbZLM.jpg)
 
 
-MODS
-Modmenu disable overlays, UI etc for clean framegrab
-  in future render minimap outside of game-frame output for navigation?
-Image Capture
-NvIFR SDK - nvidia proprietary SDK for D3D11 capture of applications and 
+#### MODS  
+**[w.i.p]**  
+Modmenu disable overlays, UI etc for clean framegrab.  
+Render minimap outside of game-frame output for navigation?  
+
+---  
+
+###### Quick Index: [Back To Top](#^) | [GTAV](#gtav) | [Image Capture](#image-capture) | [Image Processing](#image-processing) | [Key Output/Vehicle Controls](#program-output)  
+
+---  
+
+# Image Capture  
+NvIFR / Nvidia Capture SDK for Nv GPUs.  
+AMF SDK for AMD GPUs.  
+
+---  
+
+###### Quick Index: [Back To Top](#^) | [GTAV](#gtav) | [Image Capture](#image-capture) | [Image Processing](#image-processing) | [Key Output/Vehicle Controls](#program-output)  
+
+--- 
+
+# Image Processing  
+
+
+---  
+
+###### Quick Index: [Back To Top](#^) | [GTAV](#gtav) | [Image Capture](#image-capture) | [Image Processing](#image-processing) | [Key Output/Vehicle Controls](#program-output)  
+
+---  
+
+# Program Output  
+
+---  
+
+###### Quick Index: [Back To Top](#^) | [GTAV](#gtav) | [Image Capture](#image-capture) | [Image Processing](#image-processing) | [Key Output/Vehicle Controls](#program-output)
+
+---  
