@@ -1,5 +1,5 @@
 # Index (Entire Loop)
-1. [gtav](https://github.com/YTTehgaps/GTAA/wiki/Feedback-Loop:-A%E2%80%90Z#gtav)
+1. [GTAV](https://github.com/YTTehgaps/GTAA/wiki/Feedback-Loop:-A%E2%80%90Z#gtav)
 1. Image Capture
 1. Image Processing
 1. Key Output/Vehicle Controls
