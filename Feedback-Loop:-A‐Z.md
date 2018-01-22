@@ -58,7 +58,7 @@ AMF SDK for AMD GPUs.
 ---  
 
 ###### [Development/Progress Status - Image Capture](https://github.com/YTTehgaps/GTAA/projects/2)
-###### Quick Index: [Back To Top](#^) | [GTAV](#gtav) | [Image Capture](#image-capture) | [Image Processing](#image-processing) | [Key Output/Vehicle Controls](#program-output) |  
+###### Quick Index: [Back To Top](#^) | [GTAV](#gtav) | [Image Capture](#image-capture) | [Image Processing](#image-processing) | [Key Output/Vehicle Controls](#program-output)    
 
 --- 
 
